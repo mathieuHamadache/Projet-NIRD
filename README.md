@@ -4,7 +4,7 @@
 
 Bienvenue dans **Mission NIRD**, un jeu de simulation et de stratégie où vous incarnez le Proviseur d'un lycée face à un défi de taille : moderniser votre parc informatique tout en résistant à la pression des GAFAM.
 
-Ce projet a été développé dans le cadre de la [Nuit de l'Info 2023](https://www.nuitdelinfo.com/).
+Ce projet a été développé dans le cadre de la [Nuit de l'Info 2025](https://www.nuitdelinfo.com/).
 
 ## 🚀 Le Contexte
 
